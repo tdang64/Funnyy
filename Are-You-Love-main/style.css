@@ -1,64 +1,67 @@
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: "Poppins", Arial, sans-serif;
+
+  /* nền pastel dễ thương */
+  background: linear-gradient(135deg, #ffd6e8, #e6d8ff);
 }
 
-body{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    height: 100vh;
-  /* background: #3F5EFB;
-background: #3F5EFB;*/
-background: #EEAECA;
-background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(230, 175, 205, 1) 0%, rgba(224, 176, 207, 1) 0%, rgba(148, 187, 233, 1) 80%);
+.box {
+  text-align: center;
 }
 
-
-#container{
-position: relative;
-width: 500px;
-height: 600px;
-/* border: 2px solid #333; */
-margin: 5px;
-overflow: hidden;
+/* tiêu đề */
+h1 {
+  font-size: 32px;
+  color: #ff4f81;
+  margin-bottom: 20px;
 }
 
+.buttons {
+  margin-top: 30px;
+}
+.gif-container {
+  width: 100px;
+  margin: 20px auto;
 
+  border-radius: 15px;
+  overflow: hidden;
 
-#yes{
-    /* position: absolute; */
-    /* left: 200px; */
-    background-color: green;
-    border: none;
-    width: 90px;
-    border-radius: 10px;
-    font-size: 25px;
-    padding: 8px;
-    cursor: pointer;
-    transition: top 0.5, left 0.5s;   
-    margin-top: 20px;
-    color: #fff;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
 }
 
-img{
-    width: 50px;
-    height: 50px;
+button {
+  padding: 14px 34px;
+  font-size: 20px;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  margin: 10px;
+
+  /* nút mềm hơn */
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+
+  transition: all 0.3s ease;
 }
 
-#target{
-    position: absolute;
-    left: 200px;
-    background-color: red;
-    border: none;
-    width: 90px;
-    border-radius: 10px;
-    font-size: 25px;
-    padding: 8px;
-    cursor: pointer;
-    margin-top: 20px;
-    transition: top 0.5, left 0.5s;
-    color: #fff;
+/* YES dễ thương */
+#yes {
+  background: linear-gradient(135deg, #ff6fa5, #ff9ac2);
+  color: white;
+}
+
+/* hover hiệu ứng */
+#yes:hover {
+  transform: scale(1.1);
+}
+
+/* NO */
+#no {
+  background: linear-gradient(135deg, #ff7b7b, #ff4d4d);
+  color: white;
+  position: absolute;
 }
